@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local data / downloads
+downloads/
+vector_db/
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.zip
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
