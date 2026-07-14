@@ -1,6 +1,6 @@
-# AI Video Assistant
+# TalkTrack AI
 
-An end-to-end AI assistant for processing video or audio content into transcripts, summaries, action items, decisions, questions, and a retrieval-based chat experience.
+TalkTrack AI is an end-to-end assistant for processing video or audio content into transcripts, summaries, action items, decisions, questions, and a retrieval-based chat experience.
 
 ## Features
 
@@ -15,7 +15,7 @@ An end-to-end AI assistant for processing video or audio content into transcript
 1. Create and activate a Python virtual environment
 2. Install dependencies:
    ```bash
-   pip install -r Requirements.txt
+   pip install -r requirements.txt
    ```
 3. Set your environment variables in a `.env` file, for example:
    ```dotenv
@@ -34,5 +34,5 @@ An end-to-end AI assistant for processing video or audio content into transcript
 
 - `core/` – transcription, summarization, extraction, and RAG logic
 - `utils/` – audio/video preprocessing helpers
-- `app.py` – Streamlit UI
+- `app.py` – Streamlit UI for TalkTrack AI
 - `main.py` – terminal-based workflow
